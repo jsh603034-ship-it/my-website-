@@ -14,7 +14,7 @@ git init
 git add .
 git commit -m "Initial Roomly MVP"
 git branch -M main
-git remote add origin https://github.com/YOUR_ID/roomly.git
+git remote add origin https://github.com/jsh603034/roomly.git
 git push -u origin main
 ```
 
